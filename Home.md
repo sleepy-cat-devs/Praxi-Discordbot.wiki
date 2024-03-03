@@ -1,1 +1,1 @@
-Welcome to the Praxi-Discordbot wiki!
+DiscordBotの新機能を実装するリポジトリ
